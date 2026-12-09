@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "node --env-file-if-exists=.env --watch src/index.js"
+    "dev": "node --watch src/index.js"
   },
   "dependencies": {
     "@langchain/mcp-adapters": "^2.0.3",
